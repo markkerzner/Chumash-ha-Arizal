@@ -27,16 +27,16 @@ stated so far; watch for it on תפד.
 
 ### The Sages' comparison
 
-> א. וישב יעקב בארץ מגורי אביו. רז"ל אמרו א שהיה דומה לו, אבל מה שאירע לזה
+> א. וישב יעקב בארץ מגורי אביו. רז"ל אמרו א שהיה דומה לו, שכל מה שאירע לזה
 > אירע לזה.
 
 "*And Jacob dwelt in the land of his father's sojournings.* The Sages said that
-he resembled him — but [beyond that,] whatever happened to the one happened to
-the other."
+he resembled him — in that everything that happened to the one happened to the
+other."
 
 Footnote **א** gives the source: בראשית רבה פרשה פ"ד ו' — Joseph resembled
-Jacob, and what befell the one befell the other. The Arizal takes the second
-half as the point: not a likeness of face but a shared history.
+Jacob, and what befell the one befell the other. As the Arizal words it (`שכל
+מה`), the shared history *is* the resemblance, not an addition to it.
 
 ### The seventy souls
 
