@@ -28,4 +28,16 @@
 ---
 ## Permutations
 ![](../../images/permutations-120.png)
+* ותחסרהו מעט מאלהים
+* Hint to that
 ---
+## Garon
+* Sar ha mashkim
+* Sar ha hatabachim
+* Sar ha ofim
+* Hint to chachmah, binah, and gevurah
+---
+
+## Dream os Sar ha Mashkim
+* Three vines
+* Hint to chachmah

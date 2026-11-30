@@ -14,12 +14,22 @@ and runs on to **תפד** (PDF p. 3).
   permutations; the Havayot of נה"י as לחם / מלח; the three officers as חב"ד;
   פותר as Elokim throughout.
 
-**Next:** תפד (PDF p. 3), right column, from `לג' אלהים היורדים מחכמה, שריגים
-ש"ר, שני אלהי"ם, נשאר יג"ם` — the vine's three tendrils, and where the ש and ר
-of the "two Elokims" are presumably accounted for.
+- תפד — done: the האריז"ל block here is only three lines per column. The
+  vine's שריגם = ש"ר (two Elokims) + יג"ם (the third, by ב"ן); the baker's
+  סלי חרי as the three Elokims of Binah's back.
 
-**Open:** by what route an Elokim comes to ש and to ר (תפג left column) — not
-stated so far; watch for it on תפד.
+**Next:** תפה (PDF p. 4), from the word after `ואמר` — the block on תפד breaks
+off mid-sentence.
+
+**Open:**
+
+- By what route an Elokim comes to ש and to ר. Neither תפג nor תפד states it;
+  a standard route is recorded under תפד as context only.
+- `וזה חשבונו א'` (תפד): reading uncertain. And `יג"ם = 53` against
+  `ב"ן = 52` — the text bridges the one with ע"ה.
+- Why the nefesh comes from Binah here, when Binah usually gives neshamah
+  (Mark's question; the text does not explain).
+- Whether the last word of the תפג right column is חלו"ם or חל"ם.
 
 ---
 
@@ -126,3 +136,49 @@ come in, the Elokims are pushed down the body to נה"י, where bread and salt
 sweeten them — and that descent of displaced Elokims is what the Torah calls
 Pharaoh's officers in prison, dreaming. Jacob's descent and Joseph's prison
 are one event at two levels, which is what `מה שאירע לזה אירע לזה` promised.
+
+---
+
+## Page תפד — the tendrils and the baskets
+
+The block is short: three lines in the right column, three in the left, read
+right then left. It continues the sentence from the foot of תפג (`ובגפן ג'
+שריגים, רומז`) and breaks off at `ואמר`.
+
+> לג' אלהים היורדים מחכמה, שריגים ש"ר, שני אלהי"ם, נשאר יג"ם. וזה חשבונו א',
+> יג"ם ע"ה עולה ב"ן, וגם אלהים פשוט ומלא ומלא דמלא, הם ב"ן אותיות. גם שר
+> האופים ספר חלומו, והנה ג' סלי חורי לרמוז לג' אלהי"ם של בינה, שכן חורי הם
+> אחורים של בינה, ואמר
+
+"[The three tendrils allude] to the three Elokims that descend from Chochmah.
+שריגים: ש"ר is two Elokims; יג"ם remains. And this is its reckoning, one: יג"ם
+with the kollel comes to ב"ן; and also Elokim simple, filled, and filled again
+is ב"ן letters. The chief baker too told his dream: three baskets of חורי, to
+allude to the three Elokims of Binah, for חורי is the back (אחורים) of Binah.
+And he said…"
+
+**The tendrils.** The verse spells it שריגם (40:10). Take off ש"ר — the two
+Elokims already named on תפג — and יג"ם is left. That remainder is the third
+Elokim, and the Arizal shows it two ways, both landing on ב"ן:
+
+- `יגם = 10+3+40 = 53`, which the text equates with `ב"ן = 52` by ע"ה (the
+  one of the kollel).
+- Letter count: `אלהים` simple is 5 letters; filled (אלף למד הי יוד מם) 13;
+  filled again 34; `5+13+34 = 52`. The text gives only the total, ב"ן אותיות.
+
+`וזה חשבונו א'` is unclear: possibly "this [remainder] counts as the one",
+i.e. the third Elokim. Marked uncertain.
+
+ב"ן already appeared at the foot of תפב: `26+26 = 52`, the Havayot of חו"ג in
+the seventy souls.
+
+**Context, not on the page — ש and ר.** The text says one Elokim comes to ש
+and one to ר without saying how. The usual account elsewhere in the Arizal's
+writings: Elokim filled with yods, `אלף למד הי יוד מם = 111+74+15+20+80 = 300
+= ש`; and Elokim in its back form (אחוריים), `א, אל, אלה, אלהי, אלהים =
+1+31+36+46+86 = 200 = ר`. This is brought to close the open question, not as
+this passage's words.
+
+**The baskets.** `שלשה סלי חרי` (40:16): the butler's three were the Elokims
+of Chochmah, the baker's three are the Elokims of Binah. חורי is heard as
+אחורים — the same back of Binah that spread out as Tevunah on תפג.
