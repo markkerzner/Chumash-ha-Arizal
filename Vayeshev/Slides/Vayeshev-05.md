@@ -46,3 +46,7 @@
 * Elokim filled with yods: אלף למד הי יוד מם = 111+74+15+20+80 = 300 = ש                                                                                                                                               
 * Elokim in its back form: א, אל, אלה, אלהי, אלהים = 1+31+36+46+86 = 200 = ר   
 ---
+## Veoto tala
+* Sar ha Mashkim goes to his place
+* But Sar HaOfim needs to be elevated
+---
