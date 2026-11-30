@@ -67,7 +67,7 @@ Tiferet" is one region, named by where the covering stops.
 
 ### Right column: נפש, the samech, bread and salt
 
-> ת"ל, ה' אלהים עולים ת"ל. ר"ל מבחינת נפש של ז"א מצד הבינה, וזהו צ"ל [?]
+> ת"ל, ה' אלהים עולים ת"ל. ר"ל מבחינת נפש של ז"א מצד הבינה, וזהו צ"ל
 > העולה ק"ך, רמז לק"ך צירופי אלהי"ם. וזהו סמ"ך, בינה עליונה. וכשהאחורים שלה
 > מתפשטים ונעשים תבונה שנעשה ממלוי הסמך, אז הסמ"ך עולה ק"ך צירופי אלהים.
 > וזהו (תהלים ח' ו') ותחסרהו מעט מאלהים, לרמוז לזה. ומ"ש חסר מעט, רומז
@@ -80,8 +80,8 @@ implies `50+80+300 = 430`. And `ה' אלהים עולים ת"ל`: `5 × 86 = 430
 seventy "souls" are the **nefesh** of Zeir Anpin from the side of Binah, and
 that nefesh is five Elokims. (Mark's observation, confirmed on the page.)
 
-**Reading notes.** The token before `העולה ק"ך` looks like צ"ל (`90+30 = 120`)
-but is not certain. The second figure is ק"ך, clear at full resolution: the
+**Reading notes.** The token before `העולה ק"ך` is צ"ל, `90+30 = 120`
+(confirmed on Mark's crop of the column). The second figure is ק"ך, clear at full resolution: the
 samech spelled out, סמך, `60+40+20 = 120`, matching the ק"ך צירופי אלהים. The
 last word reads חלו"ם or חל"ם.
 

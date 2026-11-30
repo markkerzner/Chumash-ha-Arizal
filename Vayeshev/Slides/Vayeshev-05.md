@@ -17,7 +17,15 @@
 ## Yakov went down to Egypt
 * Chesed+Gevurah+2/3 Teferet
 * 26+26+18=70
-* 70 nefesh --> 430
-* 430 is permutations of Elokim
+* 70 nefesh --> 430 (50+80+300)
+* 430 is times Elokim
 
+---
+
+## Samech
+* Samech = 60+40+20 = 120
+* These are 120 tzirufei of Elohim
+---
+## Permutations
+![](../../images/permutations-120.png)
 ---
