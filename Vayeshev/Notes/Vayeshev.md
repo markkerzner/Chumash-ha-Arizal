@@ -4,9 +4,9 @@
 
 Scan: on Google Drive — https://drive.google.com/file/d/115PK5naxVeIMlv7BEZX093Nnx9Rz-Vl9/view?usp=drive_link — 22 pages. PDF page 1 = book page **תפב** (482; still the Vayishlach haftarah, with passage א beginning at its foot).
 
-**Passage א — in progress.** It is one continuous passage, not two: it opens at
-the foot of **תפב** (PDF p. 1), fills the האריז"ל block of **תפג** (PDF p. 2),
-and runs on to **תפד** (PDF p. 3).
+**Passage א — finished** (source: ספר הליקוטים). One continuous passage: foot
+of **תפב** (PDF p. 1), **תפג** (p. 2), **תפד** (p. 3), ending in the right
+column of **תפה** (p. 4).
 
 - תפב foot — done: Joseph resembles Jacob; the seventy souls as חו"ג and two
   thirds of ת"ת, `52 + 18 = 70`.
@@ -18,8 +18,11 @@ and runs on to **תפד** (PDF p. 3).
   vine's שריגם = ש"ר (two Elokims) + יג"ם (the third, by ב"ן); the baker's
   סלי חרי as the three Elokims of Binah's back.
 
-**Next:** תפה (PDF p. 4), from the word after `ואמר` — the block on תפד breaks
-off mid-sentence.
+- תפה, top of right column — done: `אותי השיב על כני ואותו תלה`; Binah's
+  Elokims are raised, Chochmah's stay; the copyist's note.
+
+**Next:** passage ב on תפה, `אלה תולדות` (Gen 37:2), directly under the
+ספר הליקוטים source line.
 
 **Open:**
 
@@ -182,3 +185,41 @@ this passage's words.
 **The baskets.** `שלשה סלי חרי` (40:16): the butler's three were the Elokims
 of Chochmah, the baker's three are the Elokims of Binah. חורי is heard as
 אחורים — the same back of Binah that spread out as Tevunah on תפג.
+
+---
+
+## Page תפה (top of right column) — end of passage א
+
+> אותי השיב על כני ואותו תלה, אמר שהאלהים שהם בז"א מצד הבינה, צריך להעלותם
+> למעלה שהם דינין, אמנם של חכמה לא, לפי שלא יזיקו. ואמר אותי השיב על כני,
+> ר"ל בתו"ך ז"א, ואותו תלה, שהוצרך להעלותם למעלה שהם דינין. אמר המעתיק, זה
+> הדרוש לא יובן בעצם כי אם בספר הדרושים במקומו, ע"ש.
+>
+> ספר הליקוטים
+
+"[And he said] 'me he restored to my post, and him he hanged' (Gen 41:13): he
+is saying that the Elokims in Zeir Anpin from the side of Binah must be raised
+above, because they are judgments; but those of Chochmah not, since they will
+do no harm. 'Me he restored to my post' means inside Zeir Anpin; 'and him he
+hanged', that they had to be raised above, being judgments. The copyist says:
+this teaching cannot really be understood except in ספר הדרושים, in its place;
+see there."
+
+**The two fates.** The butler is the Elokims of Chochmah, the baker those of
+Binah (תפג). Restored `על כני` = left in place inside Zeir Anpin, because
+Chochmah's Elokims do not harm. Hanged = lifted up and out, because Binah's are
+דינין. תלה is read as raising, not as killing.
+
+**The copyist's warning.** The transmitter himself says the passage is not
+understandable from here alone. Several of our open questions (the route to ש
+and ר, nefesh from Binah) may belong to what he means. ספר הדרושים is the place
+to look.
+
+**Thread for passage א.** `מה שאירע לזה אירע לזה`: Jacob's seventy souls going
+down to Egypt and Joseph's officers in prison are one process. The seventy
+*nefesh* are five Elokims, the lower level Zeir Anpin has from Binah. When the
+Havayot of Chochmah enter, the Elokims are pushed down, and they appear in the
+Torah as the officers with their dreams: the vine's three tendrils for the
+Elokims of Chochmah, the three baskets for those of Binah. The interpretation
+sorts them: Chochmah's stay within Zeir Anpin, Binah's, being judgments, are
+raised back up.
