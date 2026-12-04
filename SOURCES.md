@@ -18,6 +18,12 @@ Prices and availability were read on that date — confirm before ordering.
 
 ## The system — so the vocabulary stops being opaque
 
+- **אוצרות חיים**, R' Chaim Vital — the system in order, in the Arizal's own
+  school's words; the traditional first text. **Owned**; Mark is adding it as a
+  fixed seder alongside the weekly passage (2026-12-04).
+- **Ruled out: תלמוד עשר ספירות** (Baal HaSulam) — Mark's judgment
+  (2026-12-04): not accepted by major kabbalists, so not to be trusted as a
+  guide to the Arizal. Do not propose it again.
 - **פתחי שערים**, R' Yitzchak Isaac Chaver — the systematic map of partzufim
   and mochin. The standard answer to "what does ק"ג on the left actually mean".
   Terse; there is a modern running beiur, **פירוש בלבבי משכן אבנה**.
