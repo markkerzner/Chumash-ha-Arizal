@@ -26,6 +26,13 @@
 
 ---
 
+## New sources
+
+* Otzrot Chaim
+* Claude
+
+---
+
 ## And Pharaoh was dreaming
 
  וּפַרְעֹה חֹלֵם, וְהִנֵּה עֹמֵד עַל-הַיְאֹר.
@@ -42,12 +49,5 @@
 * 7 other cows are from Yetzirah
 * 7 stalks
 * One dream: complete oneness (yachdut)
-
----
-
-## New sources
-
-* Otzrot Chaim
-* Claude
 
 ---
