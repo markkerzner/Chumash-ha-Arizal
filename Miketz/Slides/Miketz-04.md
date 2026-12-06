@@ -45,7 +45,7 @@
 
 ## Pharaoh = periah
 
-* Pharaoh here is not the king of Egypt
+* Pharaoh: the king of Egypt, and a hint to more
 * Pharaoh = "periah", uncovering, in Malchut
 * Yeor is Yesod
 * Hint: periah of brit milah uncovers the crown

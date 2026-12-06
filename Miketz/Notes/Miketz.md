@@ -241,9 +241,15 @@ is why it says *Pharaoh… behold, he stands on the Yeor*: he has no standing
 except on the Yeor, which is Yesod."
 
 Earlier the Yeor was "Joseph, who is called Yeor"; here it is Yesod. The text
-itself therefore gives Joseph = Yeor = Yesod. And "Pharaoh" in this verse is
-not read as the king of Egypt but as a name within Malchut. Malchut stands on
-Yesod.
+itself therefore gives Joseph = Yeor = Yesod. Malchut stands on Yesod.
+
+The word is `הרמוז`, "hinted": the verse speaks of the king of Egypt and
+*hints* at פריעה in Malchut. The plain sense is not denied. `ולזה אמר` refers
+back to the earlier line, `פרעה אין לו העמידה אלא ביאור, שהוא יוסף`, so the
+two lines are one statement on two levels: the king of Egypt stands only
+through Joseph, and the uncovering in Malchut stands only on Yesod.
+(Clarified with Mark, 2026-12-05; an earlier draft of this note said Pharaoh
+"is not the king of Egypt", which overstated it.)
 
 **Mark's reading (2026-12-05):** `פריעה` is the פריעה of circumcision, the
 second act after the cutting, which uncovers. The text says only
