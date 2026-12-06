@@ -26,11 +26,11 @@
 
 ---
 
-## And Pharaoh slept
+## And Pharaoh was dreaming
 
  וּפַרְעֹה חֹלֵם, וְהִנֵּה עֹמֵד עַל-הַיְאֹר.
 
-* Pharaoh only stand on "yor"
+* Pharaoh only stands on "yor"
 * And Yosef is called "Yor"
 * He is also called "Aryeh"
 
