@@ -68,16 +68,6 @@
 
 ---
 
-## Pharaoh = periah
-
-* Pharaoh: the king of Egypt, and a hint to more
-* Pharaoh = "periah", uncovering, in Malchut
-* Yeor is Yesod
-* Hint: the periah of brit milah
-* Malchut stands on Yesod
-
----
-
 ## 7 beautiful cows
 
 * 7 qualities of Briyah
@@ -97,15 +87,6 @@
 
 ---
 
-## The eating
-
-* "The bad cows ate the good cows"
-* Life and food of Yetzirah come from Beriah
-* The bad are nourished from the good
-* "Bad" means lower
-
----
-
 ## One dream
 
 * "It is one dream", and it is doubled
@@ -115,10 +96,21 @@
 
 ---
 
-## Open questions
+## Pharaoh = periah
 
-* End of the Right, or end to the days?
-* What are the three in Tiferet that make 216?
-* How is the Yeor both Yesod and the secret of Beriah?
+* Pharaoh: the king of Egypt, and a hint to more
+* Pharaoh = "periah", uncovering, in Malchut
+* Yeor is Yesod
+* Hint: the periah of brit milah
+* Malchut stands on Yesod
+
+---
+
+## The eating
+
+* "The bad cows ate the good cows"
+* Life and food of Yetzirah come from Beriah
+* The bad are nourished from the good
+* "Bad" means lower
 
 ---
