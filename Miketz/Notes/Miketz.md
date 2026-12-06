@@ -31,11 +31,6 @@ and any footnotes.
 - `ויאר ביסוד הוא, סוד הבריאה`: how the Yeor is both Yesod and "the secret of
   Beriah".
 
-- Mark's question: Malchut is usually the Nukva; why the crown here? The text
-  says only `פריעה במלכות` — "crown" is context, not the passage. Standard
-  answer to check in אוצרות חיים: the crown of Yesod is Malchut as it is
-  within the male, the root from which the Nukva is built as a partzuf.
-
 **Settled:**
 
 - The six letters are those of the numerals שס"ה שס"ה because the two years
@@ -261,11 +256,14 @@ second act after the cutting, which uncovers. The text says only
 `מלשון פריעה במלכות` and does not mention circumcision.
 
 **Context supporting it (not in the passage):** circumcision is the covenant,
-and the covenant is Yesod; what פריעה uncovers is the עטרה, the crown, and the
-crown of Yesod is identified with Malchut. On that reading "Pharaoh stands on
-the Yeor" is the uncovered crown standing on Yesod. `מל ולא פרע כאילו לא מל`
-(Mishnah Shabbat 19:6): without the uncovering the act is incomplete. And
-Rashi on Gen 41:55 has Joseph telling the Egyptians to circumcise.
+and the covenant is Yesod, which the passage names in the same sentence.
+`מל ולא פרע כאילו לא מל` (Mishnah Shabbat 19:6): without the uncovering the
+act is incomplete. And Rashi on Gen 41:55 has Joseph telling the Egyptians to
+circumcise.
+
+**Left out, by Mark's decision (2026-12-05):** identifying this Malchut with
+the crown of Yesod. The Arizal does not say it here, so it is not taught as
+part of this passage.
 
 ### The eating
 

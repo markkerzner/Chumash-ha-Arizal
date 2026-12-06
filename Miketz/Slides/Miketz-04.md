@@ -48,7 +48,7 @@
 * Pharaoh: the king of Egypt, and a hint to more
 * Pharaoh = "periah", uncovering, in Malchut
 * Yeor is Yesod
-* Hint: periah of brit milah uncovers the crown
+* Hint: the periah of brit milah
 * Malchut stands on Yesod
 
 ---
