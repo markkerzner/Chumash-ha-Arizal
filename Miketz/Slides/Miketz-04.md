@@ -58,6 +58,6 @@
 * 7 qualities of Briyah
 * 7 other cows are from Yetzirah
 * 7 stalks
-* One dream: complete oneness (yachdut)
+* One dream: complete oneness (achdut)
 
 ---
