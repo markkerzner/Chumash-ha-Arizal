@@ -245,6 +245,17 @@ itself therefore gives Joseph = Yeor = Yesod. And "Pharaoh" in this verse is
 not read as the king of Egypt but as a name within Malchut. Malchut stands on
 Yesod.
 
+**Mark's reading (2026-12-05):** `פריעה` is the פריעה of circumcision, the
+second act after the cutting, which uncovers. The text says only
+`מלשון פריעה במלכות` and does not mention circumcision.
+
+**Context supporting it (not in the passage):** circumcision is the covenant,
+and the covenant is Yesod; what פריעה uncovers is the עטרה, the crown, and the
+crown of Yesod is identified with Malchut. On that reading "Pharaoh stands on
+the Yeor" is the uncovered crown standing on Yesod. `מל ולא פרע כאילו לא מל`
+(Mishnah Shabbat 19:6): without the uncovering the act is incomplete. And
+Rashi on Gen 41:55 has Joseph telling the Egyptians to circumcise.
+
 ### The eating
 
 > וכונת ותאכלנה הפרות רעות המראה, ר"ל, שהחיות והמזון של ז' דיצירה הם מז'
