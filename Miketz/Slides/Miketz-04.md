@@ -43,6 +43,16 @@
 
 ---
 
+## Pharaoh = periah
+
+* Pharaoh here is not the king of Egypt
+* Pharaoh = "periah", uncovering, in Malchut
+* Yeor is Yesod
+* Hint: periah of brit milah uncovers the crown
+* Malchut stands on Yesod
+
+---
+
 ## 7 beautiful cows
 
 * 7 qualities of Briyah
