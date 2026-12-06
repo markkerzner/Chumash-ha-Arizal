@@ -10,13 +10,16 @@ duplicate pages and for a Vayeshev haftarah page ahead of the parasha).
 alone, 2026-12-05. Book page not yet identified. `שנתים ימים` = 730 days, with
 the six letters 736 = אדנ"י plain and filled = קץ הימין above.
 
-**Parallel passage — begun** (source line not yet seen), from a screenshot,
-2026-12-05. Same count, then: 736 is itself `שנתים ימים` and is called
-`קץ לימים של מעלה ומטה`; Pharaoh stands only on the יאור, which is Joseph;
-יאור = אריה with the kollel. **Stopped mid-sentence** at `שהם רי"ו ארי"ה`.
+**Parallel passage — finished** (source line not seen; the last line is
+centred, so the passage ends there), from three screenshots, 2026-12-05. Same
+count, then: 736 is itself `שנתים ימים` and is called `קץ לימים של מעלה ומטה`;
+Pharaoh = פריעה in Malchut, standing only on the יאור = Yesod = Joseph;
+יאור = אריה with the kollel; the good cows and ears are Beriah, the bad ones
+Yetzirah, fed from Beriah; one dream = complete unity.
 
-**Next:** the continuation after `שהם רי"ו ארי"ה`. Also needed: the book page
-number, this passage's letter and source line, and any footnotes.
+**Next:** the next `האריז"ל` passage of the parasha. Still needed for the
+record: the book page number, the parallel passage's letter and source line,
+and any footnotes.
 
 **Open:**
 
@@ -24,7 +27,9 @@ number, this passage's letter and source line, and any footnotes.
   Right, or days? The Zohar on this verse (context, from memory — to be
   checked in מתוק מדבש, Zohar I קצ"ג) is said to distinguish two ends.
 - What "the three included together in Tiferet" are, and how they make 216.
-  The screenshot ends before the text says.
+  The text gives the total and no more.
+- `ויאר ביסוד הוא, סוד הבריאה`: how the Yeor is both Yesod and "the secret of
+  Beriah".
 
 **Settled:**
 
@@ -175,5 +180,86 @@ which are 216, Aryeh…"
 - `יאור = 10+1+6+200 = 217`; `אריה = 1+200+10+5 = 216 = רי"ו`. With the kollel
   (`ע"ה`), 216 + 1 = 217.
 
-The screenshot ends here, mid-sentence. What the three are, and how they come
-to 216, is not yet in front of us.
+The sentence closes, in the next screenshot, with the single word `יאו"ר`:
+"…which are 216, Aryeh, Yeor." The text does not say what the three are or how
+they come to 216; it gives only the total. "Included together in Tiferet"
+suggests Chesed, Gevurah and Tiferet, but that is an inference, not the text.
+
+### The seven good cows — Beriah
+
+> והנה מן היאור עולות שבע פרות יפות מראה ובריאות בשר. שבע פרות רומזים לז'
+> מדות של בריאה, שהם יפות מראה ובריאות בשר, בריאה ממש.
+
+"*And behold, from the Yeor there came up seven cows, fair to look at and fat
+of flesh.* The seven cows hint at the seven middot of Beriah, which are fair
+to look at and `בריאות` of flesh — Beriah itself."
+
+The seven middot are the seven lower sefirot, Chesed to Malchut. The reading
+turns on the verse's own word: `בריאות` (fat, healthy) is heard as `בריאה`.
+They come up *from* the Yeor.
+
+### The seven other cows — Yetzirah
+
+> ותעמודנה אצל הפרות על שפת היאור, ר"ל שבע פרות אחרות, רומזים לעולם היצירה,
+> הם על שפת היאור ולא ביאור ממש כראשונים.
+
+"*And they stood beside the cows on the bank of the Yeor* — that is, the seven
+other cows hint at the world of Yetzirah; they are on the bank of the Yeor and
+not in the Yeor itself like the first ones."
+
+The difference between the two worlds is read off the verse's geography: the
+first seven rise out of the river, the second seven only stand at its edge.
+
+### The ears of grain
+
+> עוד שבע שבלים עולות בקנה א' בריאות וטובות, ג"כ בריאה ממש, ואחריהם שבעה
+> שבלים הם דיצירה, שהם שדופות קדים,
+
+"Again, *seven ears coming up on one stalk, fat and good* — also Beriah
+itself; and after them seven ears which are of Yetzirah, *blasted by the east
+wind*."
+
+The same pair, a second time: `בריאות` again marks Beriah.
+
+### One dream
+
+> חלום א' הוא, והוא כפול. וכונה, שאין בהם פירוד כי אם אחדות שלימה.
+
+"*It is one dream* (Gen 41:25–26), and it is doubled. The meaning: there is no
+separation in them, only complete unity."
+
+Joseph's words to Pharaoh are taken as a statement about the worlds.
+
+### Pharaoh and the Yeor again
+
+> ודע, כי פרעה הרמוז כאן מלשון פריעה במלכות, ויאר ביסוד הוא, סוד הבריאה.
+> ולזה אמר פרעה והנה עומד על היאור, שאין לו העמדה אלא על היאור, שהוא יסוד,
+
+"And know that the Pharaoh hinted at here is from the word `פריעה`
+(uncovering), in Malchut; and the Yeor is in Yesod, the secret of Beriah. That
+is why it says *Pharaoh… behold, he stands on the Yeor*: he has no standing
+except on the Yeor, which is Yesod."
+
+Earlier the Yeor was "Joseph, who is called Yeor"; here it is Yesod. The text
+itself therefore gives Joseph = Yeor = Yesod. And "Pharaoh" in this verse is
+not read as the king of Egypt but as a name within Malchut. Malchut stands on
+Yesod.
+
+### The eating
+
+> וכונת ותאכלנה הפרות רעות המראה, ר"ל, שהחיות והמזון של ז' דיצירה הם מז'
+> דבריאה, הנקראים יפות מראה, וניזונים הרעות מן הטובות.
+
+"And the meaning of *the ill-looking cows ate* is that the life and food of
+the seven of Yetzirah come from the seven of Beriah, which are called fair to
+look at; the bad are nourished from the good."
+
+"Bad" here means lower, not evil, and "ate" means "receives its sustenance
+from".
+
+**Thread:** the whole opening of the parasha is read as a map from Malchut
+downward. `מקץ` and `שנתים ימים` are Malchut, the name אדנ"י in full. Pharaoh
+is the uncovering in Malchut, and it stands on the Yeor, which is Yesod and
+Joseph. Out of the Yeor comes Beriah (the fat cows and ears); beside it stands
+Yetzirah (the lean ones), which lives off Beriah. And it is "one dream": the
+levels are one unity, not separate things.
