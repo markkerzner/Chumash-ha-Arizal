@@ -10,18 +10,28 @@ duplicate pages and for a Vayeshev haftarah page ahead of the parasha).
 alone, 2026-12-05. Book page not yet identified. `שנתים ימים` = 730 days, with
 the six letters 736 = אדנ"י plain and filled = קץ הימין above.
 
-**Next:** passage ב. Also needed: the book page number of passage א and any
-footnotes at the foot of that page.
+**Parallel passage — begun** (source line not yet seen), from a screenshot,
+2026-12-05. Same count, then: 736 is itself `שנתים ימים` and is called
+`קץ לימים של מעלה ומטה`; Pharaoh stands only on the יאור, which is Joseph;
+יאור = אריה with the kollel. **Stopped mid-sentence** at `שהם רי"ו ארי"ה`.
+
+**Next:** the continuation after `שהם רי"ו ארי"ה`. Also needed: the book page
+number, this passage's letter and source line, and any footnotes.
 
 **Open:**
 
-- Why the six letters counted are those of the numerals שס"ה שס"ה and not of
-  the verse's own words. The text does not say.
-- What ties the number 736 to the title קץ הימין: the text says only "it is
-  called". And the Zohar on this verse reads `מקץ` as the end of the *left*
-  (context, from memory — to be checked in מתוק מדבש, Zohar I קצ"ג).
-- Last year's slide "קץ לימים של מעלה ומטה" is not in this passage; its source
-  is not yet found.
+- Passage א says `קץ הימין למעלה`; the parallel says `קץ לימים של מעלה ומטה`.
+  Right, or days? The Zohar on this verse (context, from memory — to be
+  checked in מתוק מדבש, Zohar I קצ"ג) is said to distinguish two ends.
+- What "the three included together in Tiferet" are, and how they make 216.
+  The screenshot ends before the text says.
+
+**Settled:**
+
+- The six letters are those of the numerals שס"ה שס"ה because the two years
+  have been turned into that number (Mark, 2026-12-05).
+- Last year's slides (the "end of days above and below", Joseph as יאור and
+  אריה) come from the parallel passage, not from passage א.
 
 ---
 
@@ -109,3 +119,61 @@ pointed: the two years finish at the End of the *Right*. To be checked.
 **Thread:** `מקץ` is read as a name, not as a preposition. Two years of days
 make 730; with their six letters 736; 736 is the name אדנ"י in full; and that
 is the קץ הימין above. Joseph's release comes when that count is complete.
+
+## Page ? — parallel passage, `ויהי מקץ שנתים ימים וכו'`
+
+Passage letter and source line not visible in the screenshot. It covers the
+same ground as passage א and goes further.
+
+### The same count
+
+> ויהי מקץ שנתים ימים וכו'. דע, כי כונת שנתים ימים, הוא כל שנה שס"ה ימים,
+> וב"פ שס"ה הם עולים תש"ל, וששה אותיות של שס"ה שס"ה, הם תשל"ו. והנה אדנ"י
+> עולה ס"ה. ומלוי אדנ"י שעולה תרע"א, עולים תשל"ו,
+
+"Know that the meaning of 'two years of days' is: each year is 365 days, twice
+365 comes to 730, and the six letters of שס"ה שס"ה make 736. Now אדנ"י comes
+to 65, and the filling of אדנ"י, which comes to 671, [together] come to 736."
+
+Same arithmetic as passage א: `365 × 2 = 730`; `730 + 6 = 736`;
+`65 + 671 = 736`.
+
+### What the 736 is called
+
+> והם שנתים ימים, והם נק' ג"כ קץ לימים של מעלה ומטה.
+
+"And they are 'two years of days', and they are also called *an end to the
+days of above and below*."
+
+Two things passage א did not say. First, the name in full **is** the
+`שנתים ימים`: the two are identified, not merely equal in number. Second, the
+same thing is also called `קץ` — so `מקץ` and `שנתים ימים` in the verse are two
+names of one level, Malchut. And here the wording is `קץ לימים`, an end to the
+*days*, above and below, where passage א had `קץ הימין`, the end of the
+*right*, above.
+
+### Pharaoh stands on the Yeor
+
+> ופרעה חולם והנה עומד על היאור, ר"ל, פרעה אין לו העמידה אלא ביאור, שהוא
+> יוסף הנק' יאור.
+
+"*And Pharaoh was dreaming, and behold he stood on the Yeor* — that is,
+Pharaoh has no standing except through the Yeor, which is Joseph, who is
+called Yeor."
+
+`עומד על` is read as "depends on". Pharaoh's very standing comes from Joseph.
+
+### Yeor and Aryeh
+
+> ונקרא אריה ע"ה, (עמוס ג' ח') אריה שאג, כי הוא מקבל מן הג' כלולים יחד בת"ת,
+> שהם רי"ו ארי"ה
+
+"And he is called Aryeh, with the kollel — (Amos 3:8) *the lion has roared* —
+because he receives from the three that are included together in Tiferet,
+which are 216, Aryeh…"
+
+- `יאור = 10+1+6+200 = 217`; `אריה = 1+200+10+5 = 216 = רי"ו`. With the kollel
+  (`ע"ה`), 216 + 1 = 217.
+
+The screenshot ends here, mid-sentence. What the three are, and how they come
+to 216, is not yet in front of us.
