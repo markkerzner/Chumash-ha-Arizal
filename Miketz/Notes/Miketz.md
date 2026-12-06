@@ -31,6 +31,11 @@ and any footnotes.
 - `ויאר ביסוד הוא, סוד הבריאה`: how the Yeor is both Yesod and "the secret of
   Beriah".
 
+- Mark's question: Malchut is usually the Nukva; why the crown here? The text
+  says only `פריעה במלכות` — "crown" is context, not the passage. Standard
+  answer to check in אוצרות חיים: the crown of Yesod is Malchut as it is
+  within the male, the root from which the Nukva is built as a partzuf.
+
 **Settled:**
 
 - The six letters are those of the numerals שס"ה שס"ה because the two years
