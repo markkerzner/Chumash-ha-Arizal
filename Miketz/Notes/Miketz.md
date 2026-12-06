@@ -2,7 +2,7 @@
 
 ## Progress
 
-Scan: on Google Drive — **link needed from Mark** — page count not yet known.
+Scan: on Google Drive — https://drive.google.com/file/d/1uOduErwv5kxe9p0np1rSTJ7DcV-8Sa34/view?usp=drive_link — page count not yet known.
 PDF page 1 = book page **?** (to be read off the first page posted; check for
 duplicate pages and for a Vayeshev haftarah page ahead of the parasha).
 

@@ -1,0 +1,46 @@
+# Miketz 04
+
+---
+
+## Two years = 730
+
+* שְׁנָתַיִם יָמִים
+* שס"ה שס"ה - 6 letters
+* 736
+
+---
+
+## 736 => קץ הימין
+
+* אדני
+* 1+4+50+10=65
+* אלף דלת נון יוד
+* 111+434+106+20=671
+* 65+671=736
+
+---
+
+## A.k.a
+
+* קץ לימים של מעלה ומטה
+
+---
+
+## And Pharaoh slept
+
+ וּפַרְעֹה חֹלֵם, וְהִנֵּה עֹמֵד עַל-הַיְאֹר.
+
+* Pharaoh only stand on "yor"
+* And Yosef is called "Yor"
+* He is also called "Aryeh"
+
+---
+
+## 7 beautiful cows
+
+* 7 qualities of Briyah
+* 7 other cows are from Yetzirah
+* 7 stalks
+* One dream: complete oneness (yachdut)
+
+---
