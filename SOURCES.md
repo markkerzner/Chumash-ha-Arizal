@@ -102,3 +102,21 @@ Frish's introduction). What that page adds beyond our passage:
   circulation: בראשית as ברא ש"י; תורת חיים — man and wife together merit 620
   and divide them, 310 each; בעל הסולם — written and oral Torah, 2 × 310 = 620.
   Worth knowing before teaching it again; none of these is in our passage.
+
+## Miketz — `ויהי מקץ שנתים ימים` (Gen 41:1), קץ הימין
+
+Collected 2026-12-05 from search listings; none of these pages was opened, and
+the Zohar has not been checked against מתוק מדבש.
+
+- **Zohar, Miketz** (vol. 1, around קצ"ג) — two "ends": one to the right
+  (`לקץ הימין`, Dan. 12:13) and one to the left (`קץ שם לחשך`, Job 28:3). As
+  reported by secondary sites, the Zohar also reads `שנתים` as ז"א and Malchut,
+  each called "year". Text: he.wikisource.org, זוהר חלק ט.
+- **בראשית רבה פ"ט, א** — `קץ שם לחשך`: a fixed term for Joseph in prison.
+- **Rashi on Daniel 12:13** — reads `הימין` simply as `הימים`, end of days.
+- **Chabadpedia, "קץ הימים וקץ הימין"** — collects the chassidic readings and
+  cites the Arizal as distinguishing the two.
+- **Not found:** the parallel in שער הפסוקים; the entry `קץ` in פרדס רימונים,
+  שער ערכי הכינויים (worth looking up in print).
+- **Unconfirmed, from memory:** the Midrash `קץ נתתי לימיני` (God's right hand
+  bound for the length of the exile), in פסיקתא דרב כהנא / איכה רבה.
