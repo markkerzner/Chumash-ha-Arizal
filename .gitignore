@@ -228,3 +228,5 @@ Scans/
 
 # Private working notes. Never committed; this repo is public.
 *.local.md
+../.DS_Store
+.DS_Store
