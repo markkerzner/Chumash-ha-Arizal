@@ -44,3 +44,10 @@
 * One dream: complete oneness (yachdut)
 
 ---
+
+## New sources
+
+* Otzrot Chaim
+* Claude
+
+---
