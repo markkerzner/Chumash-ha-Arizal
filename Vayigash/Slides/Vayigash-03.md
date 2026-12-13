@@ -86,3 +86,4 @@
 * "What is hidden from you, we revealed to you"
 * The goblet is below - and already in his hand
 * "So how would we steal the goblet?"
+---
