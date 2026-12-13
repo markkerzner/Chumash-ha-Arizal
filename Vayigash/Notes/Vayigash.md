@@ -6,18 +6,24 @@ Scan: on Google Drive — https://drive.google.com/file/d/1pIb_-WDoQQDo2APxB1if2
 PDF page 1 = book page **?** (to be read off the first page posted; check for
 duplicate pages and for a Miketz haftarah page ahead of the parasha).
 
-**Passage on verse יח (Gen 44:18) — begun**, from a screenshot of its first
-three lines, 2026-12-12. Book page and source line not yet seen. Read so far:
-Judah = Malchut approaching Joseph = Yesod; the Zohar's `כי הנה המלכים נועדו`;
-and the opening of `ב"י אדני: הם י"ב צרופי` — the screenshot stops mid-sentence
-there.
+**Passage on verse יח (Gen 44:18) — finished** (source: ליקוטי תורה), from two
+screenshots, 2026-12-12. Five lines in all: Judah = Malchut approaching
+Joseph = Yesod; the Zohar's `כי הנה המלכים נועדו`; `ב"י אדני` = the twelve
+permutations of Havayah; `ידבר נא עבדך` = Malchut is emanated from Yesod and
+is a servant to him. Book page not yet seen.
 
-**Next:** the continuation after `הם י"ב צרופי`. Still needed for the record:
-the book page number, the source line, and any footnotes.
+**Second passage on the same verse — begun.** Only its opening words are on
+the screenshot: `ויגש אליו יהודה וכו'. דע כי יהודה רומז` — it stops there.
+
+**Next:** the continuation after `דע כי יהודה רומז`. Still needed for the
+record: the book page number, the second passage's source line, and any
+footnotes.
 
 **Open:**
 
-- (none yet)
+- How `אדני` sits in `ב"י אדני: הם י"ב צרופי הוי"ה`. The text glosses the
+  phrase as the twelve permutations and says no more: whether the twelve are
+  in Malchut, or are what Malchut addresses in Yesod as "my lord".
 
 ---
 
@@ -45,7 +51,8 @@ met it there>.
 
 ## Page ? — `יח. ויגש אליו יהודה` (Gen 44:18)
 
-The `יח` at the head is the verse number. Source line not yet seen.
+The `יח` at the head is the verse number. Source line: ליקוטי תורה. The whole
+passage is five lines.
 
 ### Malchut approaches Yesod
 
@@ -73,13 +80,47 @@ Joseph, i.e. Malchut and Yesod.
 opens with this verse and applies it to Judah and Joseph, and to the joining
 of two worlds.
 
-### `בי אדני` — begun
+### `בי אדני` — the twelve permutations
 
-> ב"י אדני: הם י"ב צרופי
+> ב"י אדני: הם י"ב צרופי הוי"ה.
 
-"*Bi Adoni*: these are the twelve permutations of..."
+"*Bi Adoni*: these are the twelve permutations of Havayah."
 
-The screenshot ends here, mid-sentence. The words are the continuation of the
-same verse, `בי אדני ידבר נא עבדך`. The text writes `ב"י` with the mark of a
-numeral and glosses it "twelve permutations", so the text implies
-`בי = 2+10 = 12`. Permutations of what is not yet seen.
+The words continue the same verse, `בי אדני ידבר נא עבדך`. The text writes
+`ב"י` with the mark of a numeral and glosses it "twelve", so the text implies
+`בי = 2+10 = 12`. The twelve are the permutations of the four-letter Name.
+
+**Context:** the Name has four letters, one of them repeated, so its letters
+can be ordered in exactly twelve ways. The text does not say how the word
+`אדני` enters the reading — see Open.
+
+### The servant
+
+> ידבר נא עבדך: כי היא נאצלת ממנו ועבד לו.
+
+"*Let your servant please speak*: for she is emanated from him, and is a
+servant to him."
+
+"She" is Malchut, "him" is Yesod. Judah calls himself Joseph's servant because
+Malchut has its being from Yesod: what is emanated from another stands toward
+it as servant to master.
+
+**Thread:** each phrase of the verse is one aspect of Malchut before Yesod.
+`ויגש` — Malchut draws near; the Zohar's "kings assembled" confirms the
+meeting; `בי אדני` — the twelve permutations of Havayah; `ידבר נא עבדך` —
+Malchut is the servant because it is emanated from Yesod.
+
+---
+
+## Page ? — second passage, `ויגש אליו יהודה וכו'` (Gen 44:18)
+
+Begins on the line after the ליקוטי תורה source line. Its own source line not
+yet seen.
+
+### Opening — begun
+
+> ויגש אליו יהודה וכו'. דע כי יהודה רומז
+
+"*And Judah approached him*, etc. Know that Judah alludes..."
+
+The screenshot ends here, mid-sentence.
