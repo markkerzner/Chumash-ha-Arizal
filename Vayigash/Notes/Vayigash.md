@@ -214,6 +214,18 @@ The verse's closing words (Gen 44:18) are read as a likeness in hiddenness:
 as you hide her, so Pharaoh is something hidden, in the throat. The text says
 no more — see Open.
 
+**Context** (from memory of the Arizal's teaching on Egypt elsewhere — to be
+checked in שער הפסוקים, Vayeshev and Shemot; not in this passage): the throat
+is the narrow passage between the head and the body, through which the mochin
+must descend; Pharaoh is placed there, at the back of the neck — his name is
+the letters of `הערף` — where he draws from the mochin on their way down. The
+back is the concealed side, which would be "hidden in the throat".
+
+**Suggestion (Claude's, not the text's):** Yesod is likewise a narrow passage,
+at the lower end of the body, through which everything gathered above passes
+to Malchut. On that reading `כי כמוך כפרעה` sets the lower passage beside the
+upper one, each with something concealed in it. Unconfirmed.
+
 ### Father and brother
 
 > הלא תראה כי אדוני שאל אם יש לנו אב מצד חכמה, או אח שהוא ת"ת,
