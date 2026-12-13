@@ -12,18 +12,25 @@ Joseph = Yesod; the Zohar's `כי הנה המלכים נועדו`; `ב"י אדנ
 permutations of Havayah; `ידבר נא עבדך` = Malchut is emanated from Yesod and
 is a servant to him. Book page not yet seen.
 
-**Second passage on the same verse — begun.** Only its opening words are on
-the screenshot: `ויגש אליו יהודה וכו'. דע כי יהודה רומז` — it stops there.
+**Second passage on the same verse — in progress**, from two screenshots,
+2026-12-12/13. A fuller parallel of the first: Judah = Malchut drawing near to
+Joseph = Yesod; the Zohar on `כי הנה המלכים נועדו עברו יחדיו`, with `עברו` as
+`עובר על פשע` when they are in zivug; `ב"י` = the twelve permutations of
+Havayah; `עבדך` = Malchut emanated from him, `עבדך כמו עבודתך`; then the
+goblet = Yesod's mate, called Elokim, `גביע` with the kollel. Stops
+mid-sentence at `ואתה הסתרתה אותה תחת`.
 
-**Next:** the continuation after `דע כי יהודה רומז`. Still needed for the
-record: the book page number, the second passage's source line, and any
-footnotes.
+**Next:** the continuation after `ואתה הסתרתה אותה תחת`. Still needed for the
+record: the book page number, the second passage's source line, and footnote
+א (marked on `בזוהר`).
 
 **Open:**
 
-- How `אדני` sits in `ב"י אדני: הם י"ב צרופי הוי"ה`. The text glosses the
-  phrase as the twelve permutations and says no more: whether the twelve are
-  in Malchut, or are what Malchut addresses in Yesod as "my lord".
+- How `אדני` sits in `ב"י אדני`. The second passage ties the twelve to the
+  word `ב"י` alone (`ב"י, רמז לי"ב צירופי הוי"ה`); neither passage glosses
+  `אדני`, or says where the twelve permutations stand.
+- `וזהו עבדך ומעשי ידיך`: whether this quotes a verse or a liturgical phrase.
+  Not identified.
 
 ---
 
@@ -117,10 +124,73 @@ Malchut is the servant because it is emanated from Yesod.
 Begins on the line after the ליקוטי תורה source line. Its own source line not
 yet seen.
 
-### Opening — begun
+### Judah draws near
 
-> ויגש אליו יהודה וכו'. דע כי יהודה רומז
+> ויגש אליו יהודה וכו'. דע כי יהודה רומז למלכות, ונגש ונקרב אל יוסף שהוא
+> יסוד.
 
-"*And Judah approached him*, etc. Know that Judah alludes..."
+"*And Judah approached him*, etc. Know that Judah alludes to Malchut, and he
+approached and drew near to Joseph, who is Yesod."
+
+The same identification as in the ליקוטי תורה passage, stated in full.
+
+### The kings passed over together
+
+> וכן אמרו בזוהר (א) על פ' (תלים מ"ח ה') כי הנה המלכים נועדו עברו יחדיו, כמו
+> עובר על פשע, כשהם ביחוד בזווג יחד, אז עברו יחדיו.
+
+"And so they said in the Zohar on the verse (Psalms 48:5) *For behold, the
+kings assembled, they passed over together* — as in *who passes over
+transgression*: when they are in union, in zivug together, then *they passed
+over together*."
+
+Here the second half of the verse is read as well. `עברו` is taken in the
+sense of `עובר על פשע` (Micah 7:18), passing over, that is, forgiving. The two
+kings are Yesod and Malchut; when they are joined in zivug, transgression is
+passed over. `יחדיו` is the union itself.
+
+An `א` stands after `בזוהר` — the editor's footnote, not yet seen.
+
+### `בי` — the twelve permutations
+
+> ויאמר ב"י אדונ"י, ב"י, רמז לי"ב צירופי הוי"ה.
+
+"*And he said, Bi Adoni*: *bi* hints at the twelve permutations of Havayah."
+
+The hint is tied to the word `ב"י` by itself: `בי = 2+10 = 12`. `אדני` is not
+glossed.
+
+### The servant as handiwork
+
+> ידבר נא עבדך, הכוונה כי מלכות נאצלת ממנו, וזהו עבדך ומעשי ידיך. עבדך כמו
+> עבודתך, ואל יחר אפך בעבדך וכו'.
+
+"*Let your servant please speak*: the meaning is that Malchut is emanated from
+him, and this is 'your servant and the work of your hands'. *Your servant*
+(`עבדך`) is like *your work* (`עבודתך`). *And let your anger not burn against
+your servant*, etc."
+
+The first passage said only "she is emanated from him and is a servant to
+him". This one explains the word: `עבד` is read as `עבודה`, what has been
+worked, made. Malchut is Yesod's servant in the sense of being his handiwork.
+The verse's next clause, `ואל יחר אפך בעבדך`, is quoted and left without a
+gloss on this screenshot.
+
+### The goblet
+
+> וענין הגביע, רומז לבת זוג של יסוד שנק' אלהי"ם, כמו גבי"ע ע"ה.
+
+"And the matter of the goblet: it alludes to the mate of Yesod, who is called
+Elokim — as `גביע` with the kollel."
+
+`גביע = 3+2+10+70 = 85`, and with the kollel 86 `= אלהים = 1+30+5+10+40`. The
+goblet is Joseph's (Gen 44:2, `גביעי גביע הכסף`); Joseph is Yesod, so his
+goblet is Yesod's mate, Malchut, under the name Elokim.
+
+### `ואתה הסתרתה אותה` — begun
+
+> ואתה הסתרתה אותה תחת
+
+"And you hid her under..."
 
 The screenshot ends here, mid-sentence.
