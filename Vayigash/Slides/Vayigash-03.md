@@ -13,7 +13,8 @@
 * Yosef - Yesod
 * Yehudah - Malchut
 * Zohar: two kings stand
-
+* hamelachim noadu avru yachdav,
+* over al pesha
 ---
 
 ## Bi adoni

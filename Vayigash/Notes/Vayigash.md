@@ -12,17 +12,18 @@ Joseph = Yesod; the Zohar's `כי הנה המלכים נועדו`; `ב"י אדנ
 permutations of Havayah; `ידבר נא עבדך` = Malchut is emanated from Yesod and
 is a servant to him. Book page not yet seen.
 
-**Second passage on the same verse — in progress**, from two screenshots,
-2026-12-12/13. A fuller parallel of the first: Judah = Malchut drawing near to
-Joseph = Yesod; the Zohar on `כי הנה המלכים נועדו עברו יחדיו`, with `עברו` as
-`עובר על פשע` when they are in zivug; `ב"י` = the twelve permutations of
-Havayah; `עבדך` = Malchut emanated from him, `עבדך כמו עבודתך`; then the
-goblet = Yesod's mate, called Elokim, `גביע` with the kollel. Stops
-mid-sentence at `ואתה הסתרתה אותה תחת`.
+**Second passage on the same verse — finished** (source: ספר הליקוטים), from
+three screenshots, 2026-12-12/13. A fuller parallel of the first: Judah =
+Malchut drawing near to Joseph = Yesod; the Zohar on `כי הנה המלכים נועדו
+עברו יחדיו`, with `עברו` as `עובר על פשע` when they are in zivug; `ב"י` = the
+twelve permutations of Havayah; `עבדך כמו עבודתך`; the goblet = Yesod's mate,
+called Elokim, `גביע` with the kollel, hidden under his wings; Pharaoh hidden
+in the throat; `אב זקן` = Ehyeh of yudin with the kollel, `ילד` with the
+kollel = מ"ה; what is hidden above was revealed, so how steal the goblet below.
 
-**Next:** the continuation after `ואתה הסתרתה אותה תחת`. Still needed for the
-record: the book page number, the second passage's source line, and footnote
-א (marked on `בזוהר`).
+**Next:** the next `האריז"ל` passage of the parasha. Still needed for the
+record: the book page number, and footnote א (marked on `בזוהר` in the second
+passage).
 
 **Open:**
 
@@ -31,6 +32,11 @@ record: the book page number, the second passage's source line, and footnote
   `אדני`, or says where the twelve permutations stand.
 - `וזהו עבדך ומעשי ידיך`: whether this quotes a verse or a liturgical phrase.
   Not identified.
+- `וכן פרעה נסתר בגרון, וזמ"ש כי כמוך כפרעה`: what Pharaoh's being hidden in
+  the throat is, and in what the likeness to Joseph consists. The text states
+  it in one clause and moves on.
+- The father is asked about `מצד חכמה`, and the answer `אב זקן` is reckoned as
+  Ehyeh of yudin. The text does not say how the name relates to Chochmah.
 
 ---
 
@@ -187,10 +193,74 @@ Elokim — as `גביע` with the kollel."
 goblet is Joseph's (Gen 44:2, `גביעי גביע הכסף`); Joseph is Yesod, so his
 goblet is Yesod's mate, Malchut, under the name Elokim.
 
-### `ואתה הסתרתה אותה` — begun
+### Hidden under your wings
 
-> ואתה הסתרתה אותה תחת
+> ואתה הסתרתה אותה תחת כנפיך, ולא זזה ידך מידה,
 
-"And you hid her under..."
+"And you hid her under your wings, and your hand did not move from her hand."
 
-The screenshot ends here, mid-sentence.
+"Her" is the goblet, Yesod's mate. Judah's argument to Joseph begins here: the
+goblet was never out of your keeping. Malchut is concealed with Yesod and
+joined to him hand in hand.
+
+### Like Pharaoh
+
+> וכן פרעה נסתר בגרון, וזמ"ש כי כמוך כפרעה,
+
+"And likewise Pharaoh is hidden in the throat, and this is what is written,
+*for you are like Pharaoh*."
+
+The verse's closing words (Gen 44:18) are read as a likeness in hiddenness:
+as you hide her, so Pharaoh is something hidden, in the throat. The text says
+no more — see Open.
+
+### Father and brother
+
+> הלא תראה כי אדוני שאל אם יש לנו אב מצד חכמה, או אח שהוא ת"ת,
+
+"Do you not see that my lord asked whether we have a father, from the side of
+Chochmah, or a brother, who is Tiferet."
+
+The passage moves on to the next verse, `אדני שאל את עבדיו לאמר היש לכם אב או
+אח` (Gen 44:19). Joseph's question is read as a question about what is above
+him: `אב` is Chochmah, `אח` is Tiferet.
+
+### The old father and the child
+
+> ואמרנו שיש לנו א"ב זק"ן, שעולה כמנין אהי"ה דיודי"ן ע"ה, וילד זקונים קטן ת"ת,
+> יל"ד ע"ה עולה מ"ה.
+
+"And we said that we have *an old father*, which comes to the number of Ehyeh
+of yudin with the kollel; and *a small child of old age* — Tiferet; `ילד` with
+the kollel comes to 45."
+
+The answer is Gen 44:20, `יש לנו אב זקן וילד זקנים קטן`.
+
+- `אב זקן = (1+2) + (7+100+50) = 3 + 157 = 160`. Ehyeh filled with yudin,
+  `אלף הי יוד הי = 111 + 15 + 20 + 15 = 161`. So `אב זקן` with the kollel,
+  `160 + 1 = 161`.
+- `ילד = 10+30+4 = 44`, with the kollel `45 = מ"ה`.
+
+The child is the brother that was asked about: Tiferet.
+
+### The conclusion
+
+> אכן זה שהוא נסתר ממך גלינו לך, ואיך נגנוב ממך הגביע שהוא למטה.
+
+"Indeed, that which is hidden from you we revealed to you — so how would we
+steal from you the goblet, which is below."
+
+Father and child, Chochmah and Tiferet, stand above Yesod and are hidden from
+him; the brothers disclosed them freely. The goblet, Malchut, is below him and
+already under his wings. Whoever gave up the higher and hidden thing would not
+steal the lower one.
+
+**Context:** the form of the argument is the brothers' own from earlier in the
+story, `ואיך נגנב מבית אדניך` (Gen 44:8).
+
+**Thread:** the passage reads Judah's speech as Malchut speaking to Yesod.
+Malchut draws near, and their union is the "kings passing over together";
+she is his servant as his handiwork. The goblet is Malchut again, under the
+name Elokim, never out of Yesod's hand. The speech then turns into a plea:
+we told you of what is above you — the old father, the child — so we cannot
+have taken what is below you and already yours.
