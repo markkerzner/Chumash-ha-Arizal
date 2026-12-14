@@ -17,6 +17,11 @@ Pharaoh = פריעה in Malchut, standing only on the יאור = Yesod = Joseph;
 יאור = אריה with the kollel; the good cows and ears are Beriah, the bad ones
 Yetzirah, fed from Beriah; one dream = complete unity.
 
+**Goblet passage, Gen 44:2 — read** (source: שער הפסוקים, marked
+`מזולתו`), from one screenshot, 2026-12-13. Silver = Chesed, because Joseph =
+Yesod holds the five chasadim; `5 × טוב = 85 = גביע`; Vital adds
+`גביע = מילה = 85`. Footnote `כד` not yet seen.
+
 **Next:** the next `האריז"ל` passage of the parasha. Still needed for the
 record: the book page number, the parallel passage's letter and source line,
 and any footnotes.
@@ -283,3 +288,65 @@ is the uncovering in Malchut, and it stands on the Yeor, which is Yesod and
 Joseph. Out of the Yeor comes Beriah (the fat cows and ears); beside it stands
 Yetzirah (the lean ones), which lives off Beriah. And it is "one dream": the
 levels are one unity, not separate things.
+
+## Page ? — `ואת גביעי גביע הכסף תשים בפי וגו'` (Gen 44:2)
+
+Source: **שער הפסוקים**. Marked `(מזולתו) ... (ע"כ מזולתו)`: in Rabbi Chaim
+Vital's usage, a teaching from someone other than the Arizal. From one
+screenshot, 2026-12-13. The left edge of the left column may be slightly
+clipped. Footnote marker `כד` after `שהודעתיך`; the footnote itself is not yet
+seen.
+
+### Why the goblet is silver
+
+> (מזולתו) סוד גביע הכסף, יובן במה שהודעתיך, כי יוסף הוא היסוד דז"א, אשר בו
+> ה"ח, כי הכסף הוא בחסד, ולכן הגביע היה של כסף.
+
+"(From another.) The secret of the silver goblet will be understood from what I
+have told you: Joseph is the Yesod of Zeir Anpin, in which are the five
+chasadim; silver is in Chesed, and therefore the goblet was of silver."
+
+The text gives the chain: the goblet is Joseph's, Joseph is Yesod, Yesod holds
+the five chasadim, and silver belongs to Chesed. So the goblet is silver.
+
+**Context (not in the passage):** the five chasadim are usually described as
+coming down through Zeir Anpin's body and collecting in Yesod. Silver goes with
+Chesed and gold with Gevurah. Here the passage states only the silver half.
+
+### Five times "good"
+
+> גם כל חסד נקרא טוב, בסוד (תהלים כ"ג ו') אך טוב וחסד ירדפוני כל ימי חיי.
+> והנה ה"פ טוב, הם בגימטריא גבי"ע.
+
+"Also, every chesed is called *good*, in the secret of *Surely goodness and
+kindness shall follow me all the days of my life* (Psalms 23:6). And five times
+*tov* equals גביע in gematria."
+
+The verse sets `טוב` beside `חסד`, so each chesed is a "good". Five chasadim
+are five goods:
+
+`טוב = 9+6+2 = 17`; `5 × 17 = 85`
+`גביע = 3+2+10+70 = 85`
+
+### Rabbi Chaim Vital's addition
+
+> ונלע"ד חיים, כי גם גביע עולה בגימטריא מילה, שהיא ביסוד כנלע"ד. (ע"כ מזולתו).
+
+"And it seems to me, Chaim, that גביע also equals מילה (circumcision) in
+gematria, which is in Yesod, as seems to me. (Thus far from another.)"
+
+`מילה = 40+10+30+5 = 85`
+
+Vital signs this line with his own name. It is his remark inside the borrowed
+teaching, not the Arizal's. He reaches Yesod a second way: the covenant of
+circumcision is the mark of Yesod.
+
+**Thread:** the goblet is Joseph's, and Joseph is Yesod. Its silver is the
+Chesed that fills Yesod; its number, 85, is five times "good", the five
+chasadim. Vital adds that 85 is also מילה, the covenant that is Yesod. Both
+routes end in Yesod.
+
+**Compare Vayigash (ספר הליקוטים on 44:18):** there the goblet is Yesod's
+mate, called Elokim, by `גביע` *with the kollel* (86). Here `גביע` without the
+kollel (85) is the five chasadim in Yesod itself. The two passages give one
+word two readings, and neither mentions the other.

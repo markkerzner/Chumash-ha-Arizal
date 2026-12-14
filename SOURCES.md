@@ -32,6 +32,52 @@ Prices and availability were read on that date — confirm before ordering.
 - In English, for students: *Mystical Concepts in Chassidism* (Schochet),
   *Innerspace* (Kaplan).
 
+## From the text to practice — kavanot, yichudim, avodah
+
+Asked 2026-12-13, after the goblet passage (Gen 44:2). Listed from memory;
+editions and availability not checked.
+
+**The Arizal's own practice, written by his school**
+
+- **שער הכוונות / פרי עץ חיים**, R' Chaim Vital — the kavanot for prayer, the
+  mitzvot, Shabbat and the festivals. This is where a "practical" kavanah
+  actually lives.
+- **שער רוח הקודש**, R' Chaim Vital — the yichudim proper, as the Arizal gave
+  them to individual students, and the tikkunim for sins. Vital frames them as
+  for the prepared, not for everyone.
+
+**Turned into a practical order**
+
+- **סידור הרש"ש / נהר שלום**, R' Shalom Sharabi — the kavanot laid out word by
+  word in the prayer book; the standard of the Beit El kabbalists.
+- **משנת חסידים**, R' Emmanuel Chai Ricchi — the Lurianic practices arranged by
+  day and by mitzvah.
+- **בן איש חי**, R' Yosef Chaim of Baghdad — halachah arranged **by the weekly
+  parasha**, with the Arizal's customs and kavanot folded in.
+- **כף החיים**, R' Yaakov Chaim Sofer — on Shulchan Aruch, citing the Arizal's
+  practice throughout.
+
+**On the Chumash, for avodah**
+
+- **היכל הברכה**, the Komarno Rebbe (R' Yitzchak Isaac Yehudah Yechiel Safrin)
+  — a commentary on the Chumash steeped in the Arizal, aimed at inner service.
+  The closest match to what we are doing.
+- **תורה אור / ליקוטי תורה** (the Alter Rebbe, Chabad — not the Arizal's
+  ליקוטי תורה) — by parasha; Lurianic concepts turned into the inner life.
+  **תניא** is the systematic version.
+
+**The meaning of life — the why behind the system**
+
+- **דרך ה'** and **דעת תבונות**, Ramchal — why the world was made and what
+  the yichud accomplishes, in plain conceptual language.
+
+**In English**
+
+- *Meditation and Kabbalah*, R' Aryeh Kaplan — includes material from
+  שער רוח הקודש on the yichudim.
+- *Physician of the Soul, Healer of the Cosmos*, Lawrence Fine — academic;
+  Luria's practices and his circle.
+
 ## English on the parasha
 
 **Apples from the Orchard**, R' Moshe Wisnefsky (Thirty Seven Books, ~1,100
