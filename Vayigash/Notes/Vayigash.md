@@ -21,9 +21,15 @@ called Elokim, `גביע` with the kollel, hidden under his wings; Pharaoh hidde
 in the throat; `אב זקן` = Ehyeh of yudin with the kollel, `ילד` with the
 kollel = מ"ה; what is hidden above was revealed, so how steal the goblet below.
 
-**Next:** the next `האריז"ל` passage of the parasha. Still needed for the
-record: the book page number, and footnote א (marked on `בזוהר` in the second
-passage).
+**Third passage on the same verse — begun**, from one screenshot, 2026-12-13.
+The verse's first seven words are taken apart by letter position: first
+letters = 36, second = 73, third = 72, fourth = 560. Stops mid-sentence at
+`וה' של יהודה, הם ה'`. No interpretation of the four numbers has been given
+yet.
+
+**Next:** the continuation after `וה' של יהודה, הם ה'`. Still needed for the
+record: the book page number, the third passage's source line, and footnote א
+(marked on `בזוהר` in the second passage).
 
 **Open:**
 
@@ -276,3 +282,63 @@ she is his servant as his handiwork. The goblet is Malchut again, under the
 name Elokim, never out of Yesod's hand. The speech then turns into a plea:
 we told you of what is above you — the old father, the child — so we cannot
 have taken what is below you and already yours.
+
+---
+
+## Page ? — third passage, `ויגש אליו יהודה ויאמר בי אדני ידבר וכו'` (Gen 44:18)
+
+Begins on the line after the ספר הליקוטים source line. Its own source line not
+yet seen.
+
+### The seven words
+
+> ויגש אליו יהודה ויאמר בי אדני ידבר וכו'.
+
+The heading quotes seven words of the verse, and the passage works on exactly
+these seven, letter position by letter position.
+
+### First letters
+
+> ר"ת ואי"ו בא"י, בגימטריא ל"ו.
+
+"The initial letters, `ואיו באי`, are in gematria 36."
+
+One letter from each word: ו-יגש, א-ליו, י-הודה, ו-יאמר, ב-י, א-דני, י-דבר.
+`6+1+10+6+2+1+10 = 36`.
+
+### Second letters
+
+> ואותיות שניות ילה"י יד"ד, בגי' ע"ג.
+
+"And the second letters, `ילהי ידד`, are in gematria 73."
+
+`10+30+5+10+10+4+4 = 73`.
+
+### Third letters
+
+> אותיות שלישיות גיו אנ"ב, בגי' ע"ב.
+
+"The third letters, `גיו אנב`, are in gematria 72."
+
+Six letters, since `בי` has no third letter: `3+10+6+1+50+2 = 72`.
+
+The fifth of these reads on the scan like a ג; it is the נ of `אדני`, and only
+נ gives the stated 72.
+
+### Fourth letters
+
+> אותיות רביעיות שו"ד מי"ר, בגי' תק"ס.
+
+"The fourth letters, `שוד מיר`, are in gematria 560."
+
+`300+6+4+40+10+200 = 560`.
+
+### The ה of יהודה — begun
+
+> וה' של יהודה, הם ה'
+
+"And the ה of Yehudah — they are five..."
+
+The screenshot ends here, mid-sentence. After the fourth letters only two of
+the seven words have a letter left, `יהודה` and `ויאמר`; the text turns to the
+first of them.
