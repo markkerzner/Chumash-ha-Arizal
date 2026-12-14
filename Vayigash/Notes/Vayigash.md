@@ -21,18 +21,16 @@ called Elokim, `גביע` with the kollel, hidden under his wings; Pharaoh hidde
 in the throat; `אב זקן` = Ehyeh of yudin with the kollel, `ילד` with the
 kollel = מ"ה; what is hidden above was revealed, so how steal the goblet below.
 
-**Third passage on the same verse — read to `ע"כ מ"כ`**, from two screenshots,
-2026-12-13. The verse's first seven words taken apart by letter position give
+**Third passage on the same verse — finished** (source: ספר הליקוטים, closing
+`ע"כ מ"כ בשם אחד מתלמידי הרב`), from two screenshots, 2026-12-13. The verse's first seven words taken apart by letter position give
 four "names": 36, 73, 72, 560; the leftover ה of `יהודה` = the five letters of
 Elokim, the ר of `ויאמר` = Elokim in ribua. Kavanot: the first from the
 filling of ס"ג, the second against Binah, the third against Z"A, to sweeten
 twice פ"ר = the fourth, and the ר. Two totals: with the kolelim = שבת הגדול,
 when Jacob and Joseph are joined; 741 + ה"ר = 946 = `גורל השבת`, with
-`גורל` = Elokim in ribua + ט"ל. The last line seen is `ע"כ מ"כ`; whether a
-source line follows is not on the screenshot.
+`גורל` = Elokim in ribua + ט"ל.
 
-**Next:** whatever follows `ע"כ מ"כ` — the source line, or the next passage.
-Still needed for the record: the book page number, and footnote א (marked on
+**Next:** the next `האריז"ל` passage of the parasha. Still needed for the record: the book page number, and footnote א (marked on
 `בזוהר` in the second passage).
 
 **Open:**
@@ -299,8 +297,9 @@ have taken what is below you and already yours.
 
 ## Page ? — third passage, `ויגש אליו יהודה ויאמר בי אדני ידבר וכו'` (Gen 44:18)
 
-Begins on the line after the ספר הליקוטים source line. Its own source line not
-yet seen.
+Begins on the line after the second passage's ספר הליקוטים source line. Its
+own source line: ספר הליקוטים, with the closing note that it was found
+written in the name of one of the Rav's students.
 
 ### The seven words
 
@@ -423,16 +422,19 @@ The bracket is a correction inside the printed text, and it is right:
 ### Why it is called גורל
 
 > ונקרא גורל, בעבור שיש שם שם אלהי"ם בריבוע, שעולה הר', וגם יש ט"ל, שהוא יה"ו
-> מלא באלפי"ן, כזה: יו"ד ה"א וא"ו, הרי הכל גורל. ע"כ מ"כ.
+> מלא באלפי"ן, כזה: יו"ד ה"א וא"ו, הרי הכל גורל. ע"כ מ"כ בשם אחד מתלמידי הרב.
 
 "And it is called *goral* because there is there the name Elokim in ribua,
 which comes to the ר, and there is also ט"ל, which is יה"ו filled with alefs,
-thus: יו"ד ה"א וא"ו. So the whole is *goral*. Thus far I found written."
+thus: יו"ד ה"א וא"ו. So the whole is *goral*. Thus far I found written in the
+name of one of the Rav's students."
 
 `יוד הא ואו = 20 + 6 + 13 = 39 = ט"ל`. With Elokim in ribua,
 `200 + 39 = 239 = גורל`.
 
-`ע"כ מ"כ`, "thus far I found written", is the transmitter's closing note.
+The closing words are the transmitter's note: he found this written in the
+name of one of the Arizal's students, not named. So the passage does not come
+with R' Chaim Vital's own authority in the way the two before it may.
 
 **Thread:** the seven words are a set of kavanot. Read down the letter
 positions they give four names — 36, 73, 72, 560 — and two letters over, ה and
@@ -441,3 +443,13 @@ Z"A) are intended so as to sweeten the fourth, which is twice פ"ר, and the ר.
 Summed one way, with the kolelim, they are שבת הגדול, the joining of Jacob and
 Joseph; summed the other, with ה"ר, they are `גורל השבת`, and `גורל` itself is
 Elokim in ribua together with ט"ל.
+
+**Is this a yichud?** (Mark's question, 2026-12-13.) The text does not use the
+word. Its own terms are `צריך לכוין` (twice) and `למתק`: it is a kavanah — a
+set of names drawn out of the verse, to be intended, with the sweetening of
+the judgments as its purpose. It does not say when it is to be intended.
+In the strict sense a yichud joins two names or two partzufim; the content
+here does include a joining (`נתחבר יעקב ויוסף`), and the two earlier passages
+read the same verse as the zivug of Yesod and Malchut. So: a kavanah for
+certain; a yichud only in that looser sense, and not by the text's own name.
+(Claude's reading, unconfirmed.)
