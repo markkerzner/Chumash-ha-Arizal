@@ -21,15 +21,19 @@ called Elokim, `גביע` with the kollel, hidden under his wings; Pharaoh hidde
 in the throat; `אב זקן` = Ehyeh of yudin with the kollel, `ילד` with the
 kollel = מ"ה; what is hidden above was revealed, so how steal the goblet below.
 
-**Third passage on the same verse — begun**, from one screenshot, 2026-12-13.
-The verse's first seven words are taken apart by letter position: first
-letters = 36, second = 73, third = 72, fourth = 560. Stops mid-sentence at
-`וה' של יהודה, הם ה'`. No interpretation of the four numbers has been given
-yet.
+**Third passage on the same verse — read to `ע"כ מ"כ`**, from two screenshots,
+2026-12-13. The verse's first seven words taken apart by letter position give
+four "names": 36, 73, 72, 560; the leftover ה of `יהודה` = the five letters of
+Elokim, the ר of `ויאמר` = Elokim in ribua. Kavanot: the first from the
+filling of ס"ג, the second against Binah, the third against Z"A, to sweeten
+twice פ"ר = the fourth, and the ר. Two totals: with the kolelim = שבת הגדול,
+when Jacob and Joseph are joined; 741 + ה"ר = 946 = `גורל השבת`, with
+`גורל` = Elokim in ribua + ט"ל. The last line seen is `ע"כ מ"כ`; whether a
+source line follows is not on the screenshot.
 
-**Next:** the continuation after `וה' של יהודה, הם ה'`. Still needed for the
-record: the book page number, the third passage's source line, and footnote א
-(marked on `בזוהר` in the second passage).
+**Next:** whatever follows `ע"כ מ"כ` — the source line, or the next passage.
+Still needed for the record: the book page number, and footnote א (marked on
+`בזוהר` in the second passage).
 
 **Open:**
 
@@ -43,6 +47,14 @@ record: the book page number, the third passage's source line, and footnote א
   it in one clause and moves on.
 - The father is asked about `מצד חכמה`, and the answer `אב זקן` is reckoned as
   Ehyeh of yudin. The text does not say how the name relates to Chochmah.
+- Third passage: how the first name, 36, is "from the filling of ס"ג". The
+  text states it and points to `הלא כחלב תתיכני` without the arithmetic.
+- Third passage: the total with the kolelim. The scan reads `תשמ"ד` or
+  `תשמ"ה`; `741 + 4 = 745` fits `שבת גדול` without the ה, not `שבת הגדול`
+  as printed. To be checked on a sharper image.
+- Third passage: `שזה השבת נתחבר יעקב ויוסף` — Jacob, where the verse and the
+  two earlier passages have Judah. And what "Netzach of Yesod of Imma" is, as
+  the place of `גורל השבת`.
 
 ---
 
@@ -333,12 +345,99 @@ The fifth of these reads on the scan like a ג; it is the נ of `אדני`, and 
 
 `300+6+4+40+10+200 = 560`.
 
-### The ה of יהודה — begun
+### The two letters left over
 
-> וה' של יהודה, הם ה'
+> וה' של יהודה, הם ה' אותיות אלהי"ם. ור' של ויאמר, הוא ריבוע אלהים.
 
-"And the ה of Yehudah — they are five..."
+"And the ה of Yehudah: these are the five letters of Elokim. And the ר of
+*vayomer* is Elokim in ribua."
 
-The screenshot ends here, mid-sentence. After the fourth letters only two of
-the seven words have a letter left, `יהודה` and `ויאמר`; the text turns to the
-first of them.
+After the fourth letters only `יהודה` and `ויאמר` have a letter left. The
+ה = 5 is the count of the letters of אלהים. The ר = 200 is the name written
+out progressively: `א, אל, אלה, אלהי, אלהים = 1+31+36+46+86 = 200`.
+
+### The first name
+
+> וצריך לכוין בשם הראשון, שעולה ל"ו הוא ממלוי ס"ג, כידוע בענין (איוב י' י')
+> הלא כחלב תתיכני.
+
+"And one must intend, with the first name, which comes to 36, that it is from
+the filling of ס"ג, as is known concerning *Did You not pour me out like milk*
+(Job 10:10)."
+
+The four rows of letters are now called names, and each gets its kavanah. The
+first belongs to the filling of the name ס"ג. The text shows no arithmetic for
+this and refers to a teaching on the verse in Job as known — see Open.
+
+### The second and third names
+
+> והשם השני עולה ע"ג, כנגד בינה. והשם השלישי עולה ע"ב, כנגד ז"א,
+
+"And the second name comes to 73, against Binah. And the third name comes to
+72, against Z"A."
+
+### What is sweetened
+
+> למתק ב"פ פ"ר, שהם תק"ס כנגד שם הרביעי, ולמתק הר' הנז"ל.
+
+"— to sweeten twice פ"ר, which are 560, against the fourth name, and to
+sweeten the ר mentioned above."
+
+`פ"ר = 80+200 = 280`, and `2 × 280 = 560`, the fourth name. So the fourth row
+and the leftover ר — Elokim in ribua — are the side of judgment, and the names
+before them are intended in order to sweeten them.
+
+**Context:** פ"ר is the standing term for the judgments that need sweetening.
+
+### The first total — שבת הגדול
+
+> ואלו הד' שמות עם כללותם, עולים תשמ"ה, שהם שבת הגדול. שזה השבת נתחבר יעקב
+> ויוסף, ונקראים שבת הגדול.
+
+"And these four names with their kolelim come to 745, which are *Shabbat
+HaGadol*. For in this Shabbat Jacob and Joseph are joined, and they are called
+Shabbat HaGadol."
+
+`36 + 73 + 72 + 560 = 741`; with a kollel for each of the four names,
+`741 + 4 = 745`. The text implies `שבת גדול = 702 + 43 = 745`, the phrase
+reckoned without its ה.
+
+The number is uncertain on the scan (`תשמ"ד` or `תשמ"ה`); 745 is what the
+arithmetic gives — see Open. The joining is said of Jacob and Joseph, not of
+Judah and Joseph.
+
+### The second total — גורל השבת
+
+> ג"כ צריך לכוין, שד' שמות עולים תשמ"ו, (נ"ל תשמ"א) ועם ה"ר עולים תתקמ"ו,
+> כמנין גור"ל השב"ת, שהיא נצח של יסוד אימא.
+
+"One must also intend that the four names come to 746 (it seems to me: 741),
+and with ה"ר they come to 946, as the number of *goral haShabbat*, which is
+Netzach of Yesod of Imma."
+
+The bracket is a correction inside the printed text, and it is right:
+`36+73+72+560 = 741`. Then ה"ר, the two leftover letters, `5 + 200 = 205`, and
+`741 + 205 = 946`. `גורל = 3+6+200+30 = 239`, `השבת = 5+300+2+400 = 707`,
+`239 + 707 = 946`.
+
+### Why it is called גורל
+
+> ונקרא גורל, בעבור שיש שם שם אלהי"ם בריבוע, שעולה הר', וגם יש ט"ל, שהוא יה"ו
+> מלא באלפי"ן, כזה: יו"ד ה"א וא"ו, הרי הכל גורל. ע"כ מ"כ.
+
+"And it is called *goral* because there is there the name Elokim in ribua,
+which comes to the ר, and there is also ט"ל, which is יה"ו filled with alefs,
+thus: יו"ד ה"א וא"ו. So the whole is *goral*. Thus far I found written."
+
+`יוד הא ואו = 20 + 6 + 13 = 39 = ט"ל`. With Elokim in ribua,
+`200 + 39 = 239 = גורל`.
+
+`ע"כ מ"כ`, "thus far I found written", is the transmitter's closing note.
+
+**Thread:** the seven words are a set of kavanot. Read down the letter
+positions they give four names — 36, 73, 72, 560 — and two letters over, ה and
+ר, both forms of Elokim. The first three names (the filling of ס"ג, Binah,
+Z"A) are intended so as to sweeten the fourth, which is twice פ"ר, and the ר.
+Summed one way, with the kolelim, they are שבת הגדול, the joining of Jacob and
+Joseph; summed the other, with ה"ר, they are `גורל השבת`, and `גורל` itself is
+Elokim in ribua together with ט"ל.
