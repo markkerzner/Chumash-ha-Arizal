@@ -48,8 +48,7 @@ has a VaYishlach section; whether that section includes this מנחה passage is
   intro Otzrot, abridged version of Eitz Chaim") —
   kesertorah.org/shiur/osrot-chaim-class/; podcast feed
   https://feeds.castos.com/4xjw8. Mark's choice (2026-12-13), to go with the
-  Otzrot Chaim seder. Downloaded outside the repo, to
-  `/media/mark/data1/markkerzner/Otzrot-Chaim-Shiurim/`.
+  Otzrot Chaim seder. Mark listens through the RSS feed.
 - Not found: any shiur series on **ליקוטי תורה** on the parasha specifically.
 
 **Ruled out:** the zkolel.com weekly שער הפסוקים series — Mark's judgment
