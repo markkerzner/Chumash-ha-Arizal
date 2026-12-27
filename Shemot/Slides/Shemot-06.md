@@ -1,0 +1,11 @@
+# Shemot 06
+
+---
+##
+ וְאֵלֶּה, שְׁמוֹת בְּנֵי יִשְׂרָאֵל, הַבָּאִים, מִצְרָיְמָה אֵת יַעֲקֹב, אִישׁ וּבֵיתוֹ בָּאוּ.
+ 
+---
+## 70 faces to the Torah
+* Remez is one of them
+* Going to Egypt is like child to be born
+---
