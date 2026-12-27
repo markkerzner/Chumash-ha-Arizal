@@ -10,6 +10,9 @@
 #
 # Options:
 #   -t TEMPLATE   slide template passed to md2pptx.py (default: ES)
+#   -f SIZE       body font size in points (default: 60); a slide whose text
+#                 would not fit steps down to a smaller size. -f 0 leaves the
+#                 template's own size alone.
 #   -o OUTDIR     write the .pptx files here (default: next to the .md)
 #   -h            show this help
 #
@@ -23,13 +26,15 @@ set -euo pipefail
 
 TEMPLATE="ES"
 OUTDIR=""
+FONT_SIZE=60
 
-usage() { sed -n '2,20p' "$0" | sed 's/^# \{0,1\}//'; }
+usage() { sed -n '2,23p' "$0" | sed 's/^# \{0,1\}//'; }
 
-while getopts ":t:o:h" opt; do
+while getopts ":t:o:f:h" opt; do
     case "$opt" in
         t) TEMPLATE="$OPTARG" ;;
         o) OUTDIR="$OPTARG" ;;
+        f) FONT_SIZE="$OPTARG" ;;
         h) usage; exit 0 ;;
         \?) echo "unknown option: -$OPTARG" >&2; usage >&2; exit 1 ;;
         :)  echo "option -$OPTARG needs an argument" >&2; exit 1 ;;
@@ -104,6 +109,9 @@ for src in "${SOURCES[@]}"; do
 
     if [ -f "$out_abs" ]; then
         echo "    wrote $out_abs"
+        if [ "$FONT_SIZE" != "0" ]; then
+            "$PYTHON" "$REPO_DIR/slidefonts.py" -s "$FONT_SIZE" "$out_abs"
+        fi
         generated=$((generated + 1))
     else
         echo "    *** failed to produce $out_abs" >&2

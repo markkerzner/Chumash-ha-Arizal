@@ -112,6 +112,9 @@ Render to the session scratchpad, never into the repo.
 
 `./gen.sh <Parasha>/Slides/NN.md` builds the PowerPoint deck beside the source,
 using the Elephant Scale converter at `$ES_HOME/utils/presentations/md2pptx.py`.
-`./gen.sh` with no argument rebuilds every deck in the repo. Slide Markdown is
+`./gen.sh` with no argument rebuilds every deck in the repo. It then sets the
+body text to 60 pt (`slidefonts.py`; `-f SIZE` to change, `-f 0` to skip),
+stepping a crowded slide down a size and leaving picture and table slides alone.
+Rebuilding overwrites any hand formatting in an existing `.pptx`. Slide Markdown is
 reveal-style: `#` cover/section slide, `##` content slide, `---` between slides,
 `*` bullets, trailing `Notes:` block for speaker notes.
