@@ -2,12 +2,7 @@
 
 ## Progress
 
-Scan: on Google Drive — **link not yet added** — page count not yet known.
-PDF page 1 = book page **?** (to be read off the first page posted; check for
-duplicate pages, and for a Vayechi haftarah page or a title page for the book
-of Exodus ahead of the parasha).
-
-Nothing read yet.
+Scan: on Google Drive — https://drive.google.com/file/d/12L4iGAMv4krsateDmkxSM1NmSE5HovJy/view?usp=drive_link.
 
 **Next:** passage א, the first `האריז"ל` passage of the parasha. To record as
 we go: the book page number, each passage's letter and source line, and any
