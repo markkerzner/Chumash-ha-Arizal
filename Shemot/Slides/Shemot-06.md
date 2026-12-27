@@ -34,7 +34,7 @@
 
 ---
 
-## Ha baim mitaraima
+## Ha baim mitzraima
 * Ha ish uu beito - leida
 
 ---
