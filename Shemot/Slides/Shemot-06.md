@@ -9,3 +9,21 @@
 * Remez is one of them
 * Going to Egypt is like child to be born
 ---
+## Conception
+* Mitzraim - metzarim
+* Shemot bnei Isael - kochot of nefesh
+
+---
+## Nefesh
+* Parts of soul being built
+* Baim mitzraimah
+
+---
+
+## At Yakov
+* Im Yakov
+* Yetzer tov
+* Soul grows
+* Ein kadosh ka hashem
+* Israel kedoshim, but not by themselves
+---
