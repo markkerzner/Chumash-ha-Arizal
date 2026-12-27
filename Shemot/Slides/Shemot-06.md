@@ -27,3 +27,18 @@
 * Ein kadosh ka hashem
 * Israel kedoshim, but not by themselves
 ---
+## Ve ein biltecha
+* Their holiness comes not from others but from K"BH
+* Ve ein Tzurf Kelokeinu
+* Hashem create tzura be toch tzura
+
+---
+
+## Ha baim mitaraima
+* Ha ish uu beito - leida
+
+---
+## Vayakom melech chadash
+* That is yetzer ha ra
+* While still inside the mother
+---
